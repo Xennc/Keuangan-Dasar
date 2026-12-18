@@ -28,11 +28,10 @@
 </p>
 
 > [!NOTE]
-> **Baru di 1.3: RAB (Rencana Anggaran Biaya) yang tersambung ke angka proyek.** Susun atau tempel RAB dari Excel,
-> cetak untuk owner, lalu saat owner setuju nilainya langsung menjadi nilai kontrak. Kebutuhan bahan dan upah dari RAB
-> bisa mengisi anggaran tanpa diketik ulang.
+> **Baru di 1.4:** sapaan ikut jam komputer (termasuk dini hari), pengingat cadangan mingguan, gerak halus, dan
+> banyak perbaikan kecil hasil pemeriksaan menyeluruh. **Di 1.3:** RAB yang tersambung ke nilai kontrak dan anggaran.
 >
-> Sudah memakai 1.2? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer 1.3 sekali.
+> Sudah memakai 1.2 atau 1.3? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer 1.4 sekali.
 >
 > Versi 1.0 adalah versi yang ditulis ulang dari nol: lebih ringan, tanpa akun, ada tutorial yang menuntun
 > setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
