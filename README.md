@@ -1,36 +1,126 @@
-# Keuangan Dasar
+<p align="center">
+  <img src="gambar/logo.png" alt="Logo Keuangan Dasar" width="96" height="96">
+</p>
 
-Aplikasi keuangan proyek untuk Windows 10/11 64 bit. Kelola penawaran, rencana material, pembelian, upah harian, borongan, dan laporan dalam satu tempat.
+<h1 align="center">Keuangan Dasar</h1>
 
-## Unduh dan mulai
+<p align="center">
+  <strong>Catat keuangan proyek bangunan dari harga toko sampai laporan untuk owner, tanpa ribet dan tanpa login.</strong>
+</p>
 
-[Unduh installer versi terbaru](https://github.com/Xennc/Keuangan-Dasar/releases/latest) lalu pilih berkas `KeuanganDasar-Setup-…-x64.exe`.
+<p align="center">
+  <a href="https://github.com/Xennc/Keuangan-Dasar/releases/latest"><img src="https://img.shields.io/github/v/release/Xennc/Keuangan-Dasar?label=Unduh&color=0058db" alt="Versi terbaru"></a>
+  <a href="https://github.com/Xennc/Keuangan-Dasar/releases"><img src="https://img.shields.io/github/downloads/Xennc/Keuangan-Dasar/total?label=Diunduh&color=15803d" alt="Jumlah unduhan"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows" alt="Windows 10 dan 11">
+  <img src="https://img.shields.io/badge/bahasa-Indonesia-b91c1c" alt="Bahasa Indonesia">
+</p>
 
-1. Jalankan installer, baca pemberitahuan privasi, lalu pasang aplikasi.
-2. Buka ikon **Keuangan Dasar** di desktop. Komponen yang diperlukan sudah disertakan.
-3. Buat nama, ID, dan kata sandi pada pembukaan pertama. Tidak ada akun atau data perusahaan bawaan.
-4. Isi identitas usaha bila diperlukan untuk kop laporan, lalu mulai membuat proyek.
+<p align="center">
+  <a href="https://github.com/Xennc/Keuangan-Dasar/releases/latest"><strong>Unduh versi terbaru</strong></a> &bull;
+  <a href="#fitur">Fitur</a> &bull;
+  <a href="#memasang">Memasang</a> &bull;
+  <a href="#sudah-memakai-versi-0x">Pengguna versi 0.x</a> &bull;
+  <a href="#pertanyaan-umum">Pertanyaan umum</a>
+</p>
 
-Installer belum memiliki sertifikat penerbit Windows. Periksa asal unduhan dan cocokkan hash SHA-256 yang dilampirkan pada rilis. Paket diuji pada lingkungan lokal terpisah; pemeriksaan di mesin Windows bersih masih diperlukan.
+<p align="center">
+  <img src="gambar/beranda.png" alt="Beranda Keuangan Dasar: kas proyek, termin diterima, realisasi, dan daftar proyek" width="900">
+</p>
 
-## Pemakaian sehari-hari
+> [!NOTE]
+> **Keuangan Dasar 1.0 adalah versi baru yang ditulis ulang dari nol.** Lebih ringan, tanpa akun, ada tutorial
+> yang menuntun setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
 
-- Kalkulator memakai luas setiap lantai, tarif yang bisa diubah, jenis ruang/area sendiri, tenaga, dan biaya lokasi. Hasilnya perkiraan untuk perencanaan; nilai kontrak disepakati terpisah.
-- Vendor dan jasa mendukung upah harian serta borongan per m², volume, atau paket. Pembayaran yang dicatat masuk ke biaya proyek agar tidak dihitung dua kali.
-- Simpan foto atau denah bila perlu, lalu pilih yang masuk laporan.
-- Laporan internal dan dokumen klien dipisahkan. Ekspor Word/PDF tersedia dari aplikasi.
-- Penghapusan permanen memerlukan verifikasi dan cadangan. Cadangan lama tetap menyimpan salinan data sebelum penghapusan.
+## Fitur
 
-## Pembaruan dan data
+### Tutorial dari nol sampai paham
 
-Gunakan **Program > Periksa pembaruan** ketika terhubung ke internet. Aplikasi memeriksa tanda tangan pembaruan dan keutuhan file sebelum menjalankan installer. Kamu memilih kapan memasang pembaruan.
+Saat pertama dibuka, aplikasi menuntun 10 langkah: profil perusahaan, proyek, nilai kontrak, supplier, material,
+harga, anggaran, belanja, termin, sampai laporan. Setiap kolom disorot dan dijelaskan satu per satu.
 
-Data, akun, dan lampiran tersimpan lokal, terpisah dari folder versi program. Cadangan dibuat sebelum perubahan versi/struktur. Tetap simpan cadangan lengkap di perangkat lain. Jangan menghapus folder data saat memperbarui. Menghapus pemasangan program mempertahankan data untuk pemasangan ulang.
+<p align="center"><img src="gambar/tutorial.gif" alt="Animasi tutorial mengisi data dari awal sampai laporan" width="880"></p>
 
-Pembaruan tidak memberi pengembang akses ke komputer atau isi proyek. Menu **Simpan ringkasan pemeriksaan** hanya membuat berkas bantuan lokal; periksa sebelum membagikannya. Jangan unggah `.env`, database, kata sandi, atau data klien ke Issues.
+### Angka proyek yang langsung terbaca
 
-## Hak cipta dan distribusi
+Nilai kontrak, anggaran, realisasi, surplus atau defisit, sisa kontrak, perkiraan laba, dan piutang owner,
+masing-masing dengan penjelasan singkat. Proyek yang selesai bisa dikunci.
 
-© 2026 Kadek Dwi Andhika Priyatama. Identitas usaha di laporan dapat diubah oleh pengguna; nama pembuat aplikasi tidak disediakan sebagai pengaturan. Komponen pihak ketiga mengikuti lisensi masing-masing dan pemberitahuannya disertakan dalam installer.
+<p align="center"><img src="gambar/proyek.png" alt="Halaman proyek dengan kartu angka" width="900"></p>
 
-Repositori ini khusus unduhan dan petunjuk. Tidak memuat data perusahaan, akun pengguna, kunci penerbit, atau riwayat sumber aplikasi. Kode PHP yang diperlukan tetap menjadi bagian dari program terpasang.
+### Harga toko yang adil dibandingkan
+
+Tanda **termurah** membandingkan harga per satuan dasar setelah PPN 11%, jadi harga "sudah PPN" dan "belum PPN"
+tidak tertukar. Harga per dus atau per truk dihitung lewat konversi satuan.
+
+<p align="center"><img src="gambar/harga.png" alt="Daftar harga supplier dengan tanda termurah" width="900"></p>
+
+### Laporan berkop, siap cetak dan dibagikan
+
+Laporan internal (ada modal dan laba) dan ringkasan untuk klien, dengan logo dan profil perusahaanmu.
+Simpan sebagai PDF A4 atau salin ringkasannya ke WhatsApp.
+
+<p align="center"><img src="gambar/laporan.png" alt="Laporan keuangan proyek berkop logo" width="700"></p>
+
+### Profil perusahaan dan tampilan sesukamu
+
+<table>
+  <tr>
+    <td><img src="gambar/profil.png" alt="Profil perusahaan dengan logo"></td>
+    <td><img src="gambar/tampilan.png" alt="Pilihan warna dan gaya tabel"></td>
+  </tr>
+</table>
+
+## Memasang
+
+1. Buka [rilis terbaru](https://github.com/Xennc/Keuangan-Dasar/releases/latest) dan unduh `KeuanganDasar-Setup-…-x64.exe`.
+2. Jalankan installer. Tidak perlu hak admin.
+3. Windows SmartScreen mungkin memperingatkan karena installer belum bertanda tangan penerbit.
+   Pilih **Info lainnya**, lalu **Tetap jalankan**. Cocokkan dulu hash di `SHA256SUMS.txt` bila ingin yakin.
+4. Buka **Keuangan Dasar**, tekan **Mulai tutorial**.
+
+Butuh Windows 10 atau 11 64 bit. WebView2 sudah ada di Windows; bila belum, installer mengunduhnya.
+
+## Sudah memakai versi 0.x?
+
+Versi 1.0 dipasang **baru**, bukan lewat menu *Periksa pembaruan* di versi lama.
+
+- Data versi 0.x **tidak hilang** dan tidak diubah. Versi lama tetap bisa dibuka dari Start Menu.
+- Data lama **belum pindah otomatis** ke 1.0. Impor data lama sedang disiapkan untuk versi berikutnya.
+- Fitur RAB penawaran, kalkulator, vendor dan borongan, kalender kerja, dan foto proyek masih ada di versi 0.12.
+  Bila kamu memakainya setiap hari, tetap pakai 0.12 untuk proyek lama dan coba 1.0 untuk proyek baru.
+
+## Data dan privasi
+
+- Semua data tersimpan di komputermu. Tidak ada akun, tidak ada server, tidak ada data yang dikirim ke pengembang.
+- Cadangan satu tombol di menu **Cadangan data**. Salin file `.kdb` ke flashdisk atau Google Drive.
+- File cadangan tidak dienkripsi; perlakukan seperti dokumen keuangan.
+
+## Pertanyaan umum
+
+<details>
+<summary><strong>Bagaimana kalau ganti laptop?</strong></summary>
+
+Buat cadangan di laptop lama, salin file `.kdb` ke `Dokumen\Keuangan Dasar\Cadangan` di laptop baru, lalu tekan
+**Pulihkan** di menu Cadangan data.
+</details>
+
+<details>
+<summary><strong>Kenapa harga termurah kadang bukan angka paling kecil?</strong></summary>
+
+Karena dibandingkan setelah PPN 11%. Rp 66.500 belum PPN sebenarnya Rp 73.815, lebih mahal dari Rp 68.000 yang
+sudah termasuk PPN.
+</details>
+
+<details>
+<summary><strong>Laporannya bisa dikirim ke owner?</strong></summary>
+
+Bisa. Di halaman laporan tekan **Cetak / simpan PDF**, pilih "Simpan sebagai PDF", lalu kirim filenya. Untuk owner,
+pakai **Ringkasan untuk klien** supaya modal dan laba tidak ikut terlihat.
+</details>
+
+## Hak cipta
+
+© 2026 Kadek Dwi Andhika Priyatama. Data, logo, dan dokumen pengguna tetap milik pemiliknya masing-masing.
+Komponen pihak ketiga mengikuti lisensinya masing-masing.
+
+Repositori ini khusus unduhan dan petunjuk. Tidak memuat kode sumber, data perusahaan, atau kunci penerbit.
