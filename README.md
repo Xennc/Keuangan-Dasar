@@ -28,16 +28,25 @@
 </p>
 
 > [!NOTE]
-> **Baru di 1.2: perbarui langsung dari dalam aplikasi.** Buka menu **Pembaruan**, tekan *Cek pembaruan*, lalu
-> *Unduh dan pasang*. Data dicadangkan otomatis dulu. Juga baru: ikon untuk setiap material, logo Keuangan Dasar,
-> mode gelap yang lebih nyaman, dan installer berbahasa Indonesia.
+> **Baru di 1.3: RAB (Rencana Anggaran Biaya) yang tersambung ke angka proyek.** Susun atau tempel RAB dari Excel,
+> cetak untuk owner, lalu saat owner setuju nilainya langsung menjadi nilai kontrak. Kebutuhan bahan dan upah dari RAB
+> bisa mengisi anggaran tanpa diketik ulang.
 >
-> Sudah memakai 1.0 atau 1.1? Jalankan installer 1.2 **sekali**, datamu tetap ada. Setelah itu cukup lewat menu Pembaruan.
+> Sudah memakai 1.2? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer 1.3 sekali.
 >
 > Versi 1.0 adalah versi yang ditulis ulang dari nol: lebih ringan, tanpa akun, ada tutorial yang menuntun
 > setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
 
 ## Fitur
+
+### RAB yang tersambung ke angka proyek
+
+Susun Rencana Anggaran Biaya per kelompok pekerjaan, atau salin tabel RAB lama dari Excel lalu tempel. Jumlah, PPN 11%,
+pembulatan, dan terbilang dihitung otomatis. Isi kebutuhan bahan dan upah per satuan untuk melihat perkiraan biaya dan
+untung, lalu tekan **Masukkan ke anggaran**. Setelah owner setuju, nilai penawaran menjadi nilai kontrak. Surat RAB
+dicetak dengan kop perusahaan tanpa biaya internal.
+
+<p align="center"><img src="gambar/rab.png" alt="Tab RAB: nilai penawaran, perkiraan biaya dan untung, rincian pekerjaan" width="900"></p>
 
 ### Tutorial dari nol sampai paham
 
