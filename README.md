@@ -24,12 +24,16 @@
 </p>
 
 <p align="center">
-  <img src="gambar/beranda.png" alt="Beranda Keuangan Dasar: kas proyek, termin diterima, realisasi, dan daftar proyek" width="900">
+  <img src="gambar/beranda.png" alt="Beranda Keuangan Dasar: kas proyek, termin diterima, realisasi, dan kartu ringkas per proyek" width="900">
 </p>
 
 > [!NOTE]
-> **Keuangan Dasar 1.0 adalah versi baru yang ditulis ulang dari nol.** Lebih ringan, tanpa akun, ada tutorial
-> yang menuntun setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
+> **Baru di 1.1: tampilan yang lebih mudah dipahami sekilas.** Ikon di setiap menu dan angka, Beranda dengan
+> ringkasan per proyek, mode gelap, huruf besar, dan tombol untuk menyamarkan angka.
+> Sudah memakai 1.0? Cukup jalankan installer 1.1, datamu tetap ada.
+>
+> Versi 1.0 adalah versi yang ditulis ulang dari nol: lebih ringan, tanpa akun, ada tutorial yang menuntun
+> setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
 
 ## Fitur
 
@@ -43,7 +47,9 @@ harga, anggaran, belanja, termin, sampai laporan. Setiap kolom disorot dan dijel
 ### Angka proyek yang langsung terbaca
 
 Nilai kontrak, anggaran, realisasi, surplus atau defisit, sisa kontrak, perkiraan laba, dan piutang owner,
-masing-masing dengan penjelasan singkat. Proyek yang selesai bisa dikunci.
+masing-masing dengan ikon dan penjelasan singkat. Hijau berarti uang masuk atau hasil baik, merah berarti ada
+masalah, kuning berarti perlu diisi. Tombol **Sembunyikan angka** menyamarkan nominal saat layar dilihat orang lain.
+Proyek yang selesai bisa dikunci.
 
 <p align="center"><img src="gambar/proyek.png" alt="Halaman proyek dengan kartu angka" width="900"></p>
 
@@ -63,10 +69,19 @@ Simpan sebagai PDF A4 atau salin ringkasannya ke WhatsApp.
 
 ### Profil perusahaan dan tampilan sesukamu
 
+Mode terang, gelap, atau ikut Windows; huruf normal atau besar; 7 warna utama; dan 3 gaya tabel.
+
 <table>
   <tr>
     <td><img src="gambar/profil.png" alt="Profil perusahaan dengan logo"></td>
-    <td><img src="gambar/tampilan.png" alt="Pilihan warna dan gaya tabel"></td>
+    <td><img src="gambar/tampilan.png" alt="Pilihan mode layar, ukuran huruf, warna, dan gaya tabel"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="72%"><img src="gambar/gelap.png" alt="Halaman proyek dalam mode gelap"></td>
+    <td><img src="gambar/hp.png" alt="Beranda di layar sempit"></td>
   </tr>
 </table>
 
@@ -80,14 +95,19 @@ Simpan sebagai PDF A4 atau salin ringkasannya ke WhatsApp.
 
 Butuh Windows 10 atau 11 64 bit. WebView2 sudah ada di Windows; bila belum, installer mengunduhnya.
 
+## Sudah memakai versi 1.0?
+
+Unduh installer terbaru lalu jalankan. Versi 1.0 diganti otomatis dan semua data (proyek, harga, profil, logo)
+tetap ada. Untuk berjaga-jaga, buat dulu cadangan di menu **Cadangan data**.
+
 ## Sudah memakai versi 0.x?
 
-Versi 1.0 dipasang **baru**, bukan lewat menu *Periksa pembaruan* di versi lama.
+Versi 1.x dipasang **baru**, bukan lewat menu *Periksa pembaruan* di versi lama.
 
 - Data versi 0.x **tidak hilang** dan tidak diubah. Versi lama tetap bisa dibuka dari Start Menu.
-- Data lama **belum pindah otomatis** ke 1.0. Impor data lama sedang disiapkan untuk versi berikutnya.
+- Data lama **belum pindah otomatis** ke 1.x. Impor data lama sedang disiapkan untuk versi berikutnya.
 - Fitur RAB penawaran, kalkulator, vendor dan borongan, kalender kerja, dan foto proyek masih ada di versi 0.12.
-  Bila kamu memakainya setiap hari, tetap pakai 0.12 untuk proyek lama dan coba 1.0 untuk proyek baru.
+  Bila kamu memakainya setiap hari, tetap pakai 0.12 untuk proyek lama dan coba 1.x untuk proyek baru.
 
 ## Data dan privasi
 
