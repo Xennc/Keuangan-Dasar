@@ -28,9 +28,11 @@
 </p>
 
 > [!NOTE]
-> **Baru di 1.1: tampilan yang lebih mudah dipahami sekilas.** Ikon di setiap menu dan angka, Beranda dengan
-> ringkasan per proyek, mode gelap, huruf besar, dan tombol untuk menyamarkan angka.
-> Sudah memakai 1.0? Cukup jalankan installer 1.1, datamu tetap ada.
+> **Baru di 1.2: perbarui langsung dari dalam aplikasi.** Buka menu **Pembaruan**, tekan *Cek pembaruan*, lalu
+> *Unduh dan pasang*. Data dicadangkan otomatis dulu. Juga baru: ikon untuk setiap material, logo Keuangan Dasar,
+> mode gelap yang lebih nyaman, dan installer berbahasa Indonesia.
+>
+> Sudah memakai 1.0 atau 1.1? Jalankan installer 1.2 **sekali**, datamu tetap ada. Setelah itu cukup lewat menu Pembaruan.
 >
 > Versi 1.0 adalah versi yang ditulis ulang dari nol: lebih ringan, tanpa akun, ada tutorial yang menuntun
 > setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
@@ -95,10 +97,16 @@ Mode terang, gelap, atau ikut Windows; huruf normal atau besar; 7 warna utama; d
 
 Butuh Windows 10 atau 11 64 bit. WebView2 sudah ada di Windows; bila belum, installer mengunduhnya.
 
-## Sudah memakai versi 1.0?
+## Sudah memakai versi 1.0 atau 1.1?
 
-Unduh installer terbaru lalu jalankan. Versi 1.0 diganti otomatis dan semua data (proyek, harga, profil, logo)
+Unduh installer 1.2 lalu jalankan sekali. Versi lama diganti otomatis dan semua data (proyek, harga, profil, logo)
 tetap ada. Untuk berjaga-jaga, buat dulu cadangan di menu **Cadangan data**.
+
+## Perbarui dari dalam aplikasi (mulai 1.2)
+
+Buka menu **Pembaruan** lalu tekan **Cek pembaruan**. Bila ada versi baru, tekan **Unduh dan pasang**. Aplikasi
+membuat cadangan data dulu, mengunduh pembaruan yang ditandatangani, memasangnya, lalu membuka diri lagi.
+Aplikasi juga memeriksa sendiri sekali sehari dan memberi tanda **Baru** di menu bila ada versi baru.
 
 ## Sudah memakai versi 0.x?
 
