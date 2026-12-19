@@ -33,7 +33,9 @@
 > Tampilan layar penuh kini memakai lebar layar dengan rapi. **Di 1.5:** kalkulator di kolom angka (F9), foto dan lokasi proyek, alur proyek.
 > **Di 1.4:** sapaan ikut jam komputer, pengingat cadangan mingguan. **Di 1.3:** RAB yang tersambung ke nilai kontrak dan anggaran.
 >
-> Sudah memakai 1.2 sampai 1.5? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer 1.6 sekali.
+> **1.6.1:** tombol Selesai di akhir tutorial langsung membuka ucapan selamat.
+>
+> Sudah memakai 1.2 sampai 1.6? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer 1.6 sekali.
 >
 > Versi 1.0 adalah versi yang ditulis ulang dari nol: lebih ringan, tanpa akun, ada tutorial yang menuntun
 > setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
