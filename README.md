@@ -28,14 +28,16 @@
 </p>
 
 > [!NOTE]
-> **Baru di 1.6:** estimasi cepat per m² dari tab RAB (paket harga milik Anda, faktor lantai dan teras sesuai Permen PU 45/2007,
+> **Baru di 1.7:** titik kecil di menu Pembaruan saat ada versi baru, dan pratinjau isi menu saat kursor didiamkan di menu kiri.
+>
+> **Di 1.6:** estimasi cepat per m² dari tab RAB (paket harga milik Anda, faktor lantai dan teras sesuai Permen PU 45/2007,
 > hasilnya langsung jadi RAB draf) dan rencana termin di tab Termin (pola 30-30-30-10, status lunas/sebagian dihitung otomatis).
 > Tampilan layar penuh kini memakai lebar layar dengan rapi. **Di 1.5:** kalkulator di kolom angka (F9), foto dan lokasi proyek, alur proyek.
 > **Di 1.4:** sapaan ikut jam komputer, pengingat cadangan mingguan. **Di 1.3:** RAB yang tersambung ke nilai kontrak dan anggaran.
 >
 > **1.6.1:** tombol Selesai di akhir tutorial langsung membuka ucapan selamat.
 >
-> Sudah memakai 1.2 sampai 1.6? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer 1.6 sekali.
+> Sudah memakai 1.2 sampai 1.6 atau lebih baru? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer terbaru sekali.
 >
 > Versi 1.0 adalah versi yang ditulis ulang dari nol: lebih ringan, tanpa akun, ada tutorial yang menuntun
 > setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
