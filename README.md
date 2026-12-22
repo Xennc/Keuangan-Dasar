@@ -28,7 +28,9 @@
 </p>
 
 > [!NOTE]
-> **Baru di 1.7:** titik kecil di menu Pembaruan saat ada versi baru, dan pratinjau isi menu saat kursor didiamkan di menu kiri.
+> **Baru di 1.8:** pengingat opsional untuk bayar vendor, barang datang, dan uang masuk. Yang mendekat tampil di Beranda, tanpa popup.
+>
+> **Di 1.7:** titik kecil di menu Pembaruan saat ada versi baru, dan pratinjau isi menu saat kursor didiamkan di menu kiri.
 >
 > **Di 1.6:** estimasi cepat per m² dari tab RAB (paket harga milik Anda, faktor lantai dan teras sesuai Permen PU 45/2007,
 > hasilnya langsung jadi RAB draf) dan rencana termin di tab Termin (pola 30-30-30-10, status lunas/sebagian dihitung otomatis).
@@ -37,7 +39,7 @@
 >
 > **1.6.1:** tombol Selesai di akhir tutorial langsung membuka ucapan selamat.
 >
-> Sudah memakai 1.2 sampai 1.6 atau lebih baru? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer terbaru sekali.
+> Sudah memakai 1.2 atau lebih baru? Buka menu **Pembaruan** lalu tekan *Cek pembaruan*. Dari 1.0 atau 1.1, jalankan installer terbaru sekali.
 >
 > Versi 1.0 adalah versi yang ditulis ulang dari nol: lebih ringan, tanpa akun, ada tutorial yang menuntun
 > setiap kolom, dan laporan berkop logo perusahaanmu sendiri.
